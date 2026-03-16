@@ -1,4 +1,4 @@
-# Hi there, I'm Hasnain! 👋
+# Hi there, I'm Rada! 👋
 
 ### 🚀 Frontend Developer | React.js & Tailwind CSS Specialist
 
